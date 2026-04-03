@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@penx/typescript-config": "workspace:*",
-    "electron": "37.2.5"
+    "electron": "39.8.5"
   },
   "dependencies": {
     "@penx/constants": "workspace:*",
