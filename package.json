@@ -177,7 +177,7 @@
     "nextjs-cors": "^2.2.0",
     "nextjs-google-analytics": "^2.3.7",
     "nextjs-toploader": "^1.6.12",
-    "nodemailer": "^6.10.0",
+    "nodemailer": "^8.0.5",
     "novel": "^1.0.2",
     "octokit": "^4.0.2",
     "openai": "^5.1.0",
