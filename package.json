@@ -133,7 +133,7 @@
     "diff-match-patch": "^1.0.5",
     "downshift": "^8.2.3",
     "drizzle-kit": "^0.31.4",
-    "drizzle-orm": "^0.44.4",
+    "drizzle-orm": "^0.45.2",
     "embla-carousel": "^8.6.0",
     "embla-carousel-react": "^8.6.0",
     "emoji-mart": "^5.6.0",

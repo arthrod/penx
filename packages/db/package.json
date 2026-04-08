@@ -27,7 +27,7 @@
     "@penx/model-type": "workspace:*",
     "@penx/types": "workspace:*",
     "@penx/unique-id": "workspace:*",
-    "drizzle-orm": "^0.44.4",
+    "drizzle-orm": "^0.45.2",
     "drizzle-zod": "^0.8.2"
   }
 }
