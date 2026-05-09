@@ -73,7 +73,7 @@
     "electron-conf": "^1.3.0",
     "electron-log": "^5.4.1",
     "electron-updater": "^6.3.9",
-    "hono": "^4.8.5",
+    "hono": "^4.12.18",
     "lru-cache": "^11.1.0",
     "mastra": "^0.10.11",
     "node-mac-permissions": "^2.5.0",
