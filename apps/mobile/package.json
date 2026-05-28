@@ -112,7 +112,7 @@
     "globals": "^15.15.0",
     "ionicons": "7.2.2",
     "jsdom": "^22.1.0",
-    "postcss": "^8.5.1",
+    "postcss": "^8.5.10",
     "pullstate": "1.25",
     "reselect": "5.1.0",
     "style-loader": "^4.0.0",
